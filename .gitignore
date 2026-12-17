@@ -1,0 +1,42 @@
+# Local research tools, copied fixtures, and proof-of-concept outputs
+/.phase0/
+# Device samples and monitor logs of the behavioural study hold personal data and Apple files
+/research/device-behavior/samples/
+/research/device-behavior/logs/
+/build/
+/out/
+# Release output: built by tools/package.ps1, contains the Apple VoiceOver runtime
+/dist/
+/fixtures/private/
+__pycache__/
+
+# Portable runtime state and personal data
+/Library/
+/Backups/
+/Cache/
+/settings.json
+*.[Ii][Tt][Ll]
+*.[Ii][Tt][Dd][Bb]
+*.[Mm][Uu][Ss][Ii][Cc][Dd][Bb]
+*.[Mm]3[Uu]8
+*.[Mm]3[Uu]
+*.[Mm][Pp]3
+*.[Mm]4[AaBbPp]
+*.[Aa][Aa][Cc]
+*.[Ww][Aa][Vv]
+*.[Ff][Ll][Aa][Cc]
+*.[Aa][Ii][Ff]
+*.[Aa][Ii][Ff][Ff]
+*.[Ii][Pp][Ss][Ww]
+[Ii][Tt]unes [Ll]ibrary*.xml
+[Ii][Tt]unes [Mm]usic [Ll]ibrary*.xml
+[Ii][Tt]unes [Ll]ibrary*.plist
+[Pp]revious [Ii][Tt]unes [Ll]ibraries/
+[Ii][Pp]od_[Cc]ontrol/
+
+# Local binaries and proprietary components
+*.exe
+*.dll
+*.msi
+# The official Apple VoiceOver Kit installer is kept with the owner's approval.
+!/third_party/apple-voiceover-kit/iPodVoiceOver64.msi
