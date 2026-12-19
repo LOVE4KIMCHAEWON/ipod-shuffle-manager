@@ -39,7 +39,15 @@ Against the accepted executable (`a6713637…4107`), 18 bytes differ:
 
 The code is the accepted code.
 
-`dist` still holds the accepted 1.0 build (`iPodManager-v1.0.zip`, `f7ca8228…199d`): the publish was refused because the application was running, and nothing was changed. To move it to 1.1 later, close the application and run `.phase0/release-v1.1/publish_local.py .phase0/release-v1.1/staged-release`. It keeps the replaced files in `.phase0/release-v1.1/previous-release` and verifies the library and VoiceOver runtime by SHA-256.
+`dist` now holds 1.1. A first attempt was refused while the application was running and changed nothing. After the owner closed the application, `.phase0/release-v1.1/publish_local.py .phase0/release-v1.1/staged-release` (`formal-release.txt`):
+
+- replaced the executable and the user guide;
+- put `iPodManager-v1.1.zip` in place of `iPodManager-v1.0.zip`;
+- verified 2,719 personal files and 51 VoiceOver runtime files by SHA-256.
+
+The accepted 1.0 build (`a6713637…4107`, ZIP `f7ca8228…199d`) is kept in `.phase0/release-v1.1/previous-release`.
+
+Public repository: https://github.com/LOVE4KIMCHAEWON/ipod-shuffle-manager (release v1.1.0 with `iPodManager-v1.1.zip`). It was pushed with the project-local GitHub CLI (`.phase0/tools/gh`, config in `.phase0/tools/gh-config`).
 
 The public repository is published from a fresh single-commit history (`.phase0/github-export`), because earlier commits of these documents contain the removed personal data. The local history is unchanged.
 
